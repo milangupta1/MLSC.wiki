@@ -6,7 +6,7 @@ This product is a powerful and low-cost solution for model railroad lighting and
 Railroad lighting controllers are traditionally expensive and complex. Railroad signaling, traffic and diorama lighting require dedicated circuit boards and drivers for each light as well as complex wiring in the layout. This is cumbersome and expensive when used within large layouts, the costs running into the thousands of dollars. 
 
 ## Features
-- The controller is a fully functional railroad signaling controller/lighting effects controller. It supports block detection as well as the ability to drive switches/turnouts. The controller is fully autonomous i.e. the PC software is only required to make configuration changes to the layout. 
+- The controller is a fully functional railroad signaling controller/lighting effects controller. It supports sensor inputs (typically, block detection) as well as digital outputs (typically used to trigger switches/turnouts). The controller is fully autonomous i.e. the PC software is only required to make configuration changes to the layout. 
 
 - For lights/lighting, this solution simplifies the layout wiring to a sequential "bus" style 3-wire interface (+5V, GND, Data) and each signal/light wired in series to the bus (4 wires - +5V, GND, DataIn, DataOut). So, if there are even 12 individual lamps on a signal mast, there are only 4 wires to connect ! Each light is individually controllable with ability to configure color and brightness where relevant/applicable. 
 
