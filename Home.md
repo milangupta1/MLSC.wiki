@@ -79,6 +79,8 @@ Railroad lighting controllers are traditionally expensive and complex. Railroad 
 
 ### Features in development
 - Touchscreen Interface
+- Testing of integration with 3rd party block detection and turnout control boards eg. NCE, Digitrax kit
+- Testing of integration with 3rd party software layout managers eg. Traincontroller
 
 ## Screenshots
 
