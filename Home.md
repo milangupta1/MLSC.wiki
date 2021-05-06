@@ -1,4 +1,4 @@
-![Police Flasher](<iframe src="https://giphy.com/embed/8JDyc8hWcPPXR8glMD" width="270" height="480" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>)
+![Police Flasher](https://media.giphy.com/media/8JDyc8hWcPPXR8glMD/giphy.gif)
 
 # Model Lighting & Railroad Signalling Controller
 
