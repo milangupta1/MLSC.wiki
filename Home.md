@@ -72,6 +72,11 @@ Railroad lighting controllers are traditionally expensive and complex. Railroad 
 - maxTurnouts = 128
 - Power = 5v @ 5A max (should be plenty for 255 pixels)
 
+
+### Layout
+![](https://github.com/milangupta1/MLSC/blob/main/Layout.PNG)
+
+
 ### Features in development
 - Touchscreen Interface
 
