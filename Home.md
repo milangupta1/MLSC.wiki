@@ -1,7 +1,9 @@
 # Model Lighting & Railroad Signalling Controller
 
 ## Purpose & Description
-Model Railroading does not currently have a simple controller for lighting. Railroad lighting controllers are expensive and complex. Railroad signaling, traffic and diorama lighting require dedicated circuit boards and drivers for each light as well as complex wiring in the layout. This is cumbersome and expensive when used within large layouts, the costs running into the thousands of dollars. 
+This product is a powerful and low-cost solution for model railroad lighting and signaling control. It uses a microcontroller that is user configured via the desktop application that then drives a "bus" of addressable RGB pixels or LEDs. The RGB pixels can each be individually configured for behavior & effects. The product supports a number of predefined lighting templates - beacons, crossing signals, traffic signals, floods, emergency services flashers, railroad 2 aspect dwarf signals etc. 
+
+Railroad lighting controllers are traditionally expensive and complex. Railroad signaling, traffic and diorama lighting require dedicated circuit boards and drivers for each light as well as complex wiring in the layout. This is cumbersome and expensive when used within large layouts, the costs running into the thousands of dollars. 
 
 ## Features
 - The controller is a fully functional railroad signaling controller/lighting effects controller. It supports block detection as well as the ability to drive switches/turnouts. The controller is fully autonomous i.e. the PC software is only required to make configuration changes to the layout. 
