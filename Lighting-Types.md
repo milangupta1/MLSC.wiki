@@ -19,5 +19,6 @@ Almost any LED based light can be used with the T-Adapter, although, without col
 
 ## Floods & Street Lighting
 ![Street Lights](https://media.giphy.com/media/vpNLxioQzcu0C9zHBW/giphy.gif)
+
 These are commonly available street lights (LED) that are compatible using a T-Adapter. 
 Almost any LED based light can be used with the T-Adapter, although, without color control. 
