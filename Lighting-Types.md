@@ -1,5 +1,7 @@
 ## Traffic
 ![Traffic Signal - Flashing / Linked](https://media.giphy.com/media/1Tv7MvTLhwwwU72C1s/giphy.gif)
+![Traffic Signal - Linked](https://media.giphy.com/media/2yRrB6lhdwOFmSOYwt/giphy.gif)
+
 ## Crossing
 
 ## Safety
