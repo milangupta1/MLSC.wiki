@@ -13,6 +13,12 @@ Almost any LED based light can be used with the T-Adapter, although, without col
 ![Police Flasher 2](https://media.giphy.com/media/GcuWI1jFMBfoL3KNrs/giphy.gif)
 ![Fire Rescue Flasher](https://media.giphy.com/media/DeypFi3Uu8qSb3OOOF/giphy.gif)
 
+This uses a 3-pixel module that has been fitted onto a Matchbox series toy car. You can see a few of the animations supported. 
+- Police Flasher supports 3 different animations
+- Ambulance Flasher supports 2 different animations
+- Fire Flasher supports 1 animation
+Additional animations can be made available upon request. 
+
 ## Beacons
 
 ## Special Effects
