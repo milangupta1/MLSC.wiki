@@ -4,6 +4,7 @@
 
 These are commonly available traffic signals (LED) that are compatible using a T-Adapter. 
 Almost any LED based light can be used with the T-Adapter, although, without color control. 
+The controller has a built in state machine that controls the traffic signals. Also, it has the ability to "link" and "mirror" traffic signals. That along with the "rules" engine/triggers, the possibilities are endless in animating different scenarios. 
 
 
 ## Crossing
