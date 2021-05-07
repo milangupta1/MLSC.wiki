@@ -1,5 +1,5 @@
 ![Police Flasher](https://media.giphy.com/media/8JDyc8hWcPPXR8glMD/giphy.gif)
-![Traffic Signal - Linked](https://media.giphy.com/media/sNAakok0PVCdm6AJWg/giphy.gif)
+![Traffic Signal - Flashing / Linked](https://media.giphy.com/media/1Tv7MvTLhwwwU72C1s/giphy.gif)
 ![Fire Rescue Flasher](https://media.giphy.com/media/DeypFi3Uu8qSb3OOOF/giphy.gif)
 
 # Model Lighting & Railroad Signalling Controller
