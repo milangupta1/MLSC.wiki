@@ -17,6 +17,7 @@ This uses a 3-pixel module that has been fitted onto a Matchbox series toy car. 
 - Police Flasher supports 3 different animations
 - Ambulance Flasher supports 2 different animations
 - Fire Flasher supports 1 animation
+
 Additional animations can be made available upon request. 
 
 ## Beacons
