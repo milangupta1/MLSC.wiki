@@ -1,5 +1,6 @@
 * [Model Lighting & Signalling Controller (MLSC)](https://github.com/milangupta1/MLSC/wiki)
   * [Parts](https://github.com/milangupta1/MLSC/wiki/Parts)
+  * [Layout](https://github.com/milangupta1/MLSC/Layout)
   * [Lighting Types](https://github.com/milangupta1/MLSC/wiki/Lighting-Types)
   * [Block Signaling](https://github.com/milangupta1/MLSC/wiki/Block-Signalling)
   * Model Railroad Layouts 101 - Supplemental Information
