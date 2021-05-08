@@ -3,7 +3,7 @@ As the hobby has evolved, there are emerging standards that are well accepted wi
 
 Digitrax (LocoNet) and Lenz have proprietary protocols for their command bus (CAB) although, do comply with the DCC standards for train control. LCC is the new NMRA standard for establishing a common bus/protocol for accessories (signals, turnouts, lights, etc.). This is primarily due to speed limitations of the DCC bus (8 kilobits/sec), hence, adding signaling and lighting (accessories) will not scale. LCC uses the well proven CAN bus protocol, however, the complexity remains a concern. 
 
-![](https://github.com/milangupta1/Public/blob/main/rr%20layout.png)
+![](https://github.com/milangupta1/MLSC/blob/main/rr%20layout.PNG)
 
 ### Links
 - [NMRA - National Model Railroad Association - DCC standard](https://www.nmra.org/)
